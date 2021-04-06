@@ -1,1 +1,1 @@
-Welcome to the Metal.Weight.Calculator wiki!
+Welcome to the MetalWeightCalculator wiki!
