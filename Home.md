@@ -38,7 +38,7 @@ There are two types of errors: `GreaterThanZero` and `InvalidRatio`.
 
 `InvalidArgumentsException` will be throw during validation. `ValidationErrors` property of an `InvalidArgumentsException` object will contain all `ValidationError` objects in a list. 
 
-`Message` of `InvalidArgumentsException` will contain concatenation of all error messages.
+`Message` property of `InvalidArgumentsException` will contain concatenation of all error messages.
 
 #### ValidationError
 
