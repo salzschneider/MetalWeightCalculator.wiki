@@ -1,5 +1,5 @@
 
-## Example application - Validation and error handling
+## Validation and error handling
 
 The complete example below shows metal weight and length calculating in a simple console application.
 
