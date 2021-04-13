@@ -23,8 +23,8 @@ Most common metal shapes are implemented like pipes, bars, angels and theirs var
 You can calculate the `weight` or the `length` of a shape. Every shape has two static methods:  `CalculateWeight` and `CalculateLength`. You don't need to (and you can't) instantiate them.  
 
 ```csharp
-var weight = MetalWeightCalculator.RoundPipe.CalculateWeight(100, 20, 1000, 7.56);
-var length = MetalWeightCalculator.RoundPipe.CalculateLength(100, 20, 1000, 7.56);    
+double weight = MetalWeightCalculator.RoundPipe.CalculateWeight(100, 20, 1000, 7.56);
+double length = MetalWeightCalculator.RoundPipe.CalculateLength(100, 20, 1000, 7.56);    
 ```
 
 ## Validation
@@ -37,6 +37,8 @@ There are two types of errors: `GreaterThanZero` and `InvalidRatio`.
 * **InvalidRatio**: defines argument relations. For instance - in case of RoundPipe - diameter of the pipe must be greater than thickness. 
 
 `InvalidArgumentsException` will be throw during validation. `ValidationErrors` property of an `InvalidArgumentsException` object will contain all `ValidationError` objects in a list. 
+
+`Message` of `InvalidArgumentsException` will contain concatenation of all error messages.
 
 #### ValidationError
 
@@ -55,7 +57,7 @@ It uses **International System of Units (SI)** . Every length-typed parameter an
 `Density` structure contains the density of the most commonly used metals. 
 
 ```csharp
-var steel = Density.Steel; //7.85
-var aluminium = Density.Aluminium; //2.72
+double steel = Density.Steel; //7.85
+double aluminium = Density.Aluminium; //2.72
 ```
 

@@ -1,6 +1,6 @@
 ## [[Home]]
 
-* [[Example application]|Example-Application]]
+* [[Example application|Example-Application]]
 * [[Validation example|Validation-Example]]
 
 ## Releases
