@@ -4,7 +4,7 @@ Metal Weight Calculator is a fast and simple library for calculating weights or 
 
 ## Installing from NuGet
 
-The supported platforms are .NET/.NET Core, .NET Framework 4.5+. It's a simple .Net Standard 2.1 project. 
+The supported platforms are .NET Core, .NET Framework 4.5+. It's a simple .Net Standard 2.1 project. 
 
 ```
 $ dotnet add package MetalWeightCalculator
